@@ -7,7 +7,7 @@ Welcome to my GitHub Wiki page! Here you can find information about our projects
 
 ## Projects
 
-### [Brainstorm](Our Projects)
+### [Brainstorm](Our-Projects)
 
 ### [Scrum](Our Projects)
 
