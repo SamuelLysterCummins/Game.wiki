@@ -6,16 +6,13 @@ Welcome to my GitHub Wiki page! Here you can find information about our projects
 ---
 
 ## Projects
-Below are some of the projects I've worked on. Click on each to learn more about them and see the source code.
 
-### [Project Title 1](GitHub_Project_Link)
-Short description of the project.
+## ### [Brainstorm](Our Projects)
 
-### [Project Title 2](GitHub_Project_Link)
-Short description of the project.
+## ### [Scrum](Our Projects)
 
-### [Project Title 3](GitHub_Project_Link)
-Short description of the project.
+## ### [Pitch](Our Projects)
+
 
 ---
 
