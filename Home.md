@@ -1,4 +1,4 @@
-# [Princess Cut Loose]
+# Princess Cut Loose
 # [Royal DollHouse Studio]
 
 Welcome to my GitHub Wiki page! Here you can find information about our projects. 
