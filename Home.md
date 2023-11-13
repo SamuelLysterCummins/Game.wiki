@@ -1,13 +1,7 @@
-# [Your Name]
-## [Your Title or Position | Institution or Company]
+# [Princess Cut Loose]
+**## [Royal DollHouse Studio]**
 
-Welcome to my GitHub Wiki page! Here you can find information about my projects, skills, and interests. I am a software developer with a passion for creating innovative solutions and contributing to open source.
-
-### About
-A brief introduction about your background, what kind of projects you're interested in, and what you're currently working on.
-
-### Skills
-Enumerate your skills, such as programming languages, tools, or frameworks you're proficient in.
+Welcome to my GitHub Wiki page! Here you can find information about our projects. 
 
 ---
 
