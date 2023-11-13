@@ -1,0 +1,2 @@
+- Email: [RoyalDollStudio@gmail.com](mailto:RoyalDollStudio@gmail.com)
+- Discord: [https://discord.gg/RoyalDollHouse](https://discord.gg/RoyalDollHouse)
