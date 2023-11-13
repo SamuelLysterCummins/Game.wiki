@@ -1,2 +1,2 @@
-**## # Our Projects**
+# Our Projects
 # Links:
